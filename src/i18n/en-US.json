@@ -1,0 +1,12 @@
+{
+  "meta.title": "Switch",
+  "meta.description": "Immediate boolean switch with switch semantics.",
+  "props.modelValue": "Switch state.",
+  "props.label": "Accessible name.",
+  "props.size": "Switch size.",
+  "props.disabled": "Whether interaction is disabled.",
+  "props.id": "Native id.",
+  "events.update:modelValue": "Emitted when the state changes.",
+  "events.change": "State after the user toggles it.",
+  "examples.BasicDemo": "Basic usage"
+}

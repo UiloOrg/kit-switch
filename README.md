@@ -6,7 +6,6 @@
 
 - 分类：表单
 - 起始版本：0.1.0
-- 文档：[switch](../../../docs/components/switch.md)
 
 ## 安装
 
@@ -68,20 +67,20 @@ const telemetry = ref(false);
 
 ### 属性
 
-| 属性          | 类型      | 默认值  | 说明         |
-| ------------- | --------- | ------- | ------------ |
-| `modelValue?` | `boolean` | `false` | 开关状态。   |
-| `label?`      | `string`  | `—`     | 可访问名称。 |
-| `size?`       | `'sm'     | 'md'`   | `'md'`       | 开关尺寸。 |
-| `disabled?`   | `boolean` | `false` | 是否禁用。   |
-| `id?`         | `string`  | `—`     | 原生 id。    |
+| 属性 | 类型 | 默认值 | 说明 |
+| --- | --- | --- | --- |
+| `modelValue?` | `boolean` | `false` | 开关状态。 |
+| `label?` | `string` | `—` | 可访问名称。 |
+| `size?` | `'sm' | 'md'` | `'md'` | 开关尺寸。 |
+| `disabled?` | `boolean` | `false` | 是否禁用。 |
+| `id?` | `string` | `—` | 原生 id。 |
 
 ### 事件
 
-| 事件                | 参数               | 说明               |
-| ------------------- | ------------------ | ------------------ |
-| `update:modelValue` | `[value: boolean]` | 状态变化。         |
-| `change`            | `[value: boolean]` | 用户切换后的状态。 |
+| 事件 | 参数 | 说明 |
+| --- | --- | --- |
+| `update:modelValue` | `[value: boolean]` | 状态变化。 |
+| `change` | `[value: boolean]` | 用户切换后的状态。 |
 
 ## 示例
 

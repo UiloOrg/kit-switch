@@ -67,20 +67,20 @@ const telemetry = ref(false);
 
 ### Props
 
-| Prop | Type | Default | Description |
-| --- | --- | --- | --- |
-| `modelValue?` | `boolean` | `false` | Switch state. |
-| `label?` | `string` | `—` | Accessible name. |
-| `size?` | `'sm' | 'md'` | `'md'` | Switch size. |
-| `disabled?` | `boolean` | `false` | Whether interaction is disabled. |
-| `id?` | `string` | `—` | Native id. |
+| Prop          | Type      | Default | Description                      |
+| ------------- | --------- | ------- | -------------------------------- |
+| `modelValue?` | `boolean` | `false` | Switch state.                    |
+| `label?`      | `string`  | `—`     | Accessible name.                 |
+| `size?`       | `'sm'     | 'md'`   | `'md'`                           | Switch size. |
+| `disabled?`   | `boolean` | `false` | Whether interaction is disabled. |
+| `id?`         | `string`  | `—`     | Native id.                       |
 
 ### Events
 
-| Event | Payload | Description |
-| --- | --- | --- |
-| `update:modelValue` | `[value: boolean]` | Emitted when the state changes. |
-| `change` | `[value: boolean]` | State after the user toggles it. |
+| Event               | Payload            | Description                      |
+| ------------------- | ------------------ | -------------------------------- |
+| `update:modelValue` | `[value: boolean]` | Emitted when the state changes.  |
+| `change`            | `[value: boolean]` | State after the user toggles it. |
 
 ## Examples
 

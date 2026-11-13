@@ -41,7 +41,7 @@ const toggle = (): void => {
   position: relative;
   display: inline-flex;
   align-items: center;
-  padding: 2px;
+  padding: calc(var(--uilo-space-1) / 2);
   border: 0;
   border-radius: var(--uilo-radius-full);
   background: var(--uilo-color-neutral-300);

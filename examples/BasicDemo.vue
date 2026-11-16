@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue';
 
-import { USwitch } from '../src';
+import { USwitch } from '@uilo/kit-switch';
 
 const autoUpdate = ref(true);
 const telemetry = ref(false);

@@ -28,7 +28,7 @@ const toggle = (): void => {
     class="u-switch"
     :class="[`u-switch--${size}`, { 'is-checked': modelValue, 'is-disabled': disabled }]"
     :aria-checked="modelValue"
-    :aria-label="label || undefined"
+    v-bind="label ? { 'aria-label': label } : {}"
     :disabled="disabled"
     @click="toggle"
   >

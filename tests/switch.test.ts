@@ -17,4 +17,21 @@ describe('USwitch', () => {
     await wrapper.trigger('click');
     expect(wrapper.emitted('update:modelValue')).toBeUndefined();
   });
+
+  it('支持 lg 尺寸与 token 颜色', () => {
+    const wrapper = mount(USwitch, {
+      props: {
+        modelValue: true,
+        size: 'lg',
+        onColor: 'var(--uilo-color-action-danger)',
+      },
+    });
+    expect(wrapper.classes()).toContain('u-switch--lg');
+    expect(wrapper.attributes('style')).toContain('--uilo-color-action-danger');
+
+    const off = mount(USwitch, {
+      props: { modelValue: false, offColor: 'var(--uilo-color-neutral-300)' },
+    });
+    expect(off.attributes('style')).toContain('--uilo-color-neutral-300');
+  });
 });

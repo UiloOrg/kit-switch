@@ -10,7 +10,7 @@ const props = withDefaults(defineProps<Props>(), {
 });
 const emit = defineEmits<Emits>();
 
-const size = useComponentSize(props, ['sm', 'md']);
+const size = useComponentSize(props, ['sm', 'md', 'lg']);
 
 const toggle = (): void => {
   if (props.disabled) return;
@@ -29,6 +29,15 @@ const toggle = (): void => {
     :class="[`u-switch--${size}`, { 'is-checked': modelValue, 'is-disabled': disabled }]"
     :aria-checked="modelValue"
     v-bind="label ? { 'aria-label': label } : {}"
+    :style="
+      modelValue
+        ? onColor
+          ? { background: onColor }
+          : undefined
+        : offColor
+          ? { background: offColor }
+          : undefined
+    "
     :disabled="disabled"
     @click="toggle"
   >

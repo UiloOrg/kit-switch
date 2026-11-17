@@ -6,17 +6,12 @@
 
 - 分类：表单
 - 起始版本：0.1.0
+- 仓库：[UiloOrg/kit-switch](https://github.com/UiloOrg/kit-switch)
 
 ## 安装
 
 ```bash
 pnpm add @uilo/kit-switch
-```
-
-按需引入样式：
-
-```ts
-import '@uilo/kit-switch/style.css';
 ```
 
 ## 使用
@@ -63,17 +58,23 @@ const telemetry = ref(false);
 </style>
 ```
 
+## 示例
+
+- `BasicDemo.vue`：基础用法
+
 ## API
 
 ### 属性
 
-| 属性          | 类型      | 默认值  | 说明         |
-| ------------- | --------- | ------- | ------------ |
-| `modelValue?` | `boolean` | `false` | 开关状态。   |
-| `label?`      | `string`  | `—`     | 可访问名称。 |
-| `size?`       | `'sm'     | 'md'`   | `'md'`       | 开关尺寸。 |
-| `disabled?`   | `boolean` | `false` | 是否禁用。   |
-| `id?`         | `string`  | `—`     | 原生 id。    |
+| 属性          | 类型      | 默认值  | 说明                                       |
+| ------------- | --------- | ------- | ------------------------------------------ |
+| `modelValue?` | `boolean` | `false` | 开关状态。                                 |
+| `label?`      | `string`  | `—`     | 可访问名称。                               |
+| `size?`       | `'sm'     | 'md'    | 'lg'`                                      | `'md'` | 开关尺寸。 |
+| `onColor?`    | `string`  | `—`     | 开启态背景；仅接受 `--uilo-*` token 变量。 |
+| `offColor?`   | `string`  | `—`     | 关闭态背景；仅接受 `--uilo-*` token 变量。 |
+| `disabled?`   | `boolean` | `false` | 是否禁用。                                 |
+| `id?`         | `string`  | `—`     | 原生 id。                                  |
 
 ### 事件
 
@@ -81,7 +82,3 @@ const telemetry = ref(false);
 | ------------------- | ------------------ | ------------------ |
 | `update:modelValue` | `[value: boolean]` | 状态变化。         |
 | `change`            | `[value: boolean]` | 用户切换后的状态。 |
-
-## 示例
-
-- `BasicDemo.vue`：基础用法

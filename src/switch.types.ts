@@ -11,7 +11,11 @@ export interface Props {
    * 开关尺寸。
    * @default 'md'
    */
-  size?: 'sm' | 'md';
+  size?: 'sm' | 'md' | 'lg';
+  /** 开启态背景；仅接受 `--uilo-*` token 变量。 */
+  onColor?: string;
+  /** 关闭态背景；仅接受 `--uilo-*` token 变量。 */
+  offColor?: string;
   /**
    * 是否禁用。
    * @default false

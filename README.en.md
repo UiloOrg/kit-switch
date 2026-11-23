@@ -6,12 +6,17 @@ Immediate boolean switch with switch semantics.
 
 - Category：Form
 - Since：0.1.0
-- Repository：[UiloOrg/kit-switch](https://github.com/UiloOrg/kit-switch)
 
 ## Install
 
 ```bash
 pnpm add @uilo/kit-switch
+```
+
+Import styles：
+
+```ts
+import '@uilo/kit-switch/style.css';
 ```
 
 ## Usage
@@ -58,10 +63,6 @@ const telemetry = ref(false);
 </style>
 ```
 
-## Examples
-
-- `BasicDemo.en-US.vue`: Basic usage
-
 ## API
 
 ### Props
@@ -82,3 +83,8 @@ const telemetry = ref(false);
 | ------------------- | ------------------ | -------------------------------- |
 | `update:modelValue` | `[value: boolean]` | Emitted when the state changes.  |
 | `change`            | `[value: boolean]` | State after the user toggles it. |
+
+## Examples
+
+- `BasicDemo.en-US.vue`: Basic usage
+- `FeaturesDemo.en-US.vue`: Custom colors

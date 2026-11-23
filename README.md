@@ -6,12 +6,17 @@
 
 - 分类：表单
 - 起始版本：0.1.0
-- 仓库：[UiloOrg/kit-switch](https://github.com/UiloOrg/kit-switch)
 
 ## 安装
 
 ```bash
 pnpm add @uilo/kit-switch
+```
+
+按需引入样式：
+
+```ts
+import '@uilo/kit-switch/style.css';
 ```
 
 ## 使用
@@ -58,10 +63,6 @@ const telemetry = ref(false);
 </style>
 ```
 
-## 示例
-
-- `BasicDemo.vue`：基础用法
-
 ## API
 
 ### 属性
@@ -82,3 +83,8 @@ const telemetry = ref(false);
 | ------------------- | ------------------ | ------------------ |
 | `update:modelValue` | `[value: boolean]` | 状态变化。         |
 | `change`            | `[value: boolean]` | 用户切换后的状态。 |
+
+## 示例
+
+- `BasicDemo.vue`：基础用法
+- `FeaturesDemo.vue`：FeaturesDemo

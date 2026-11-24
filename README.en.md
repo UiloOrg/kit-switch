@@ -1,22 +1,19 @@
 # USwitch Switch
 
-> Auto-generated. Edit TSDoc in `src/*.types.ts` or `src/meta.ts`, then run `pnpm docs:gen`.
+[简体中文](https://github.com/UiloOrg/kit-switch/blob/main/README.md) | English
+
+> Auto-generated. Edit TSDoc in `src/*.types.ts` (or the component `<script>` block) or `src/meta.ts`, then run `pnpm docs:gen`.
 
 Immediate boolean switch with switch semantics.
 
 - Category：Form
 - Since：0.1.0
+- Repository：[UiloOrg/kit-switch](https://github.com/UiloOrg/kit-switch)
 
 ## Install
 
 ```bash
 pnpm add @uilo/kit-switch
-```
-
-Import styles：
-
-```ts
-import '@uilo/kit-switch/style.css';
 ```
 
 ## Usage
@@ -33,18 +30,27 @@ const telemetry = ref(false);
 
 <template>
   <div class="demo">
-    <label class="demo__row">
-      <USwitch v-model="autoUpdate" label="Auto update" />
-      <span>Auto update</span>
-    </label>
-    <label class="demo__row">
-      <USwitch v-model="telemetry" label="Telemetry" size="sm" />
-      <span>Send anonymous telemetry</span>
-    </label>
-    <label class="demo__row">
-      <USwitch :model-value="true" disabled label="Disabled" />
-      <span>Disabled state</span>
-    </label>
+    <section class="demo-item">
+      <h3 class="demo-item__title">Basic switch</h3>
+      <label class="demo__row">
+        <USwitch v-model="autoUpdate" label="Auto update" />
+        <span>Auto update</span>
+      </label>
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">Small size</h3>
+      <label class="demo__row">
+        <USwitch v-model="telemetry" label="Telemetry" size="sm" />
+        <span>Send anonymous telemetry</span>
+      </label>
+    </section>
+    <section class="demo-item">
+      <h3 class="demo-item__title">Disabled state</h3>
+      <label class="demo__row">
+        <USwitch :model-value="true" disabled label="Disabled" />
+        <span>Disabled state</span>
+      </label>
+    </section>
   </div>
 </template>
 
@@ -60,22 +66,42 @@ const telemetry = ref(false);
   gap: var(--uilo-space-2);
   font-size: var(--uilo-font-size-13);
 }
+
+.demo-item {
+  display: grid;
+  justify-items: start;
+  flex: 1 1 100%;
+  gap: var(--uilo-space-2);
+  min-width: 0;
+}
+
+.demo-item__title {
+  margin: 0;
+  color: var(--uilo-color-text-secondary);
+  font-size: var(--uilo-font-size-13);
+  font-weight: var(--uilo-font-weight-medium);
+}
 </style>
 ```
+
+## Examples
+
+- `BasicDemo.en-US.vue`: Basic usage
+- `FeaturesDemo.en-US.vue`: Custom colors
 
 ## API
 
 ### Props
 
-| Prop          | Type      | Default | Description                      |
-| ------------- | --------- | ------- | -------------------------------- |
-| `modelValue?` | `boolean` | `false` | Switch state.                    |
-| `label?`      | `string`  | `—`     | Accessible name.                 |
-| `size?`       | `'sm'     | 'md'    | 'lg'`                            | `'md'` | Switch size. |
-| `onColor?`    | `string`  | `—`     | —                                |
-| `offColor?`   | `string`  | `—`     | —                                |
-| `disabled?`   | `boolean` | `false` | Whether interaction is disabled. |
-| `id?`         | `string`  | `—`     | Native id.                       |
+| Prop          | Type                   | Default | Description                      |
+| ------------- | ---------------------- | ------- | -------------------------------- |
+| `modelValue?` | `boolean`              | `false` | Switch state.                    |
+| `label?`      | `string`               | `—`     | Accessible name.                 |
+| `size?`       | `'sm' \| 'md' \| 'lg'` | `'md'`  | Switch size.                     |
+| `onColor?`    | `string`               | `—`     | —                                |
+| `offColor?`   | `string`               | `—`     | —                                |
+| `disabled?`   | `boolean`              | `false` | Whether interaction is disabled. |
+| `id?`         | `string`               | `—`     | Native id.                       |
 
 ### Events
 
@@ -83,8 +109,3 @@ const telemetry = ref(false);
 | ------------------- | ------------------ | -------------------------------- |
 | `update:modelValue` | `[value: boolean]` | Emitted when the state changes.  |
 | `change`            | `[value: boolean]` | State after the user toggles it. |
-
-## Examples
-
-- `BasicDemo.en-US.vue`: Basic usage
-- `FeaturesDemo.en-US.vue`: Custom colors

@@ -1,22 +1,22 @@
-# USwitch 开关
+# USwitch Switch
 
-简体中文 | [English](https://github.com/UiloOrg/kit-switch/blob/main/README.en.md)
+English | [简体中文](https://github.com/UiloOrg/kit-switch/blob/main/README.zh-CN.md)
 
-> 自动生成，请修改 `src/*.types.ts`（或组件 `<script>` 块）的 TSDoc 或 `src/meta.ts` 后运行 `pnpm docs:gen`。
+> Auto-generated. Edit TSDoc in `src/*.types.ts` (or the component `<script>` block) or `src/meta.ts`, then run `pnpm docs:gen`.
 
-即时生效的布尔开关，具备 switch 无障碍语义。
+Immediate boolean switch with switch semantics.
 
-- 分类：表单
-- 起始版本：0.1.0
-- 仓库：[UiloOrg/kit-switch](https://github.com/UiloOrg/kit-switch)
+- Category：Form
+- Since：0.1.0
+- Repository：[UiloOrg/kit-switch](https://github.com/UiloOrg/kit-switch)
 
-## 安装
+## Install
 
 ```bash
 pnpm add @uilo/kit-switch
 ```
 
-## 使用
+## Usage
 
 ```vue
 <script setup lang="ts">
@@ -31,24 +31,24 @@ const telemetry = ref(false);
 <template>
   <div class="demo">
     <section class="demo-item">
-      <h3 class="demo-item__title">基础开关</h3>
+      <h3 class="demo-item__title">Basic switch</h3>
       <label class="demo__row">
-        <USwitch v-model="autoUpdate" label="自动更新" />
-        <span>自动更新</span>
+        <USwitch v-model="autoUpdate" label="Auto update" />
+        <span>Auto update</span>
       </label>
     </section>
     <section class="demo-item">
-      <h3 class="demo-item__title">小尺寸</h3>
+      <h3 class="demo-item__title">Small size</h3>
       <label class="demo__row">
-        <USwitch v-model="telemetry" label="遥测" size="sm" />
-        <span>发送匿名遥测</span>
+        <USwitch v-model="telemetry" label="Telemetry" size="sm" />
+        <span>Send anonymous telemetry</span>
       </label>
     </section>
     <section class="demo-item">
-      <h3 class="demo-item__title">禁用状态</h3>
+      <h3 class="demo-item__title">Disabled state</h3>
       <label class="demo__row">
-        <USwitch :model-value="true" disabled label="禁用" />
-        <span>禁用状态</span>
+        <USwitch :model-value="true" disabled label="Disabled" />
+        <span>Disabled state</span>
       </label>
     </section>
   </div>
@@ -84,28 +84,28 @@ const telemetry = ref(false);
 </style>
 ```
 
-## 示例
+## Examples
 
-- `BasicDemo.vue`：基础用法
-- `FeaturesDemo.vue`：自定义颜色
+- `BasicDemo.en-US.vue`: Basic usage
+- `FeaturesDemo.en-US.vue`: Custom colors
 
 ## API
 
-### 属性
+### Props
 
-| 属性          | 类型                   | 默认值  | 说明                                       |
-| ------------- | ---------------------- | ------- | ------------------------------------------ |
-| `modelValue?` | `boolean`              | `false` | 开关状态。                                 |
-| `label?`      | `string`               | `—`     | 可访问名称。                               |
-| `size?`       | `'sm' \| 'md' \| 'lg'` | `'md'`  | 开关尺寸。                                 |
-| `onColor?`    | `string`               | `—`     | 开启态背景；仅接受 `--uilo-*` token 变量。 |
-| `offColor?`   | `string`               | `—`     | 关闭态背景；仅接受 `--uilo-*` token 变量。 |
-| `disabled?`   | `boolean`              | `false` | 是否禁用。                                 |
-| `id?`         | `string`               | `—`     | 原生 id。                                  |
+| Prop          | Type                   | Default | Description                      |
+| ------------- | ---------------------- | ------- | -------------------------------- |
+| `modelValue?` | `boolean`              | `false` | Switch state.                    |
+| `label?`      | `string`               | `—`     | Accessible name.                 |
+| `size?`       | `'sm' \| 'md' \| 'lg'` | `'md'`  | Switch size.                     |
+| `onColor?`    | `string`               | `—`     | —                                |
+| `offColor?`   | `string`               | `—`     | —                                |
+| `disabled?`   | `boolean`              | `false` | Whether interaction is disabled. |
+| `id?`         | `string`               | `—`     | Native id.                       |
 
-### 事件
+### Events
 
-| 事件                | 参数               | 说明               |
-| ------------------- | ------------------ | ------------------ |
-| `update:modelValue` | `[value: boolean]` | 状态变化。         |
-| `change`            | `[value: boolean]` | 用户切换后的状态。 |
+| Event               | Payload            | Description                      |
+| ------------------- | ------------------ | -------------------------------- |
+| `update:modelValue` | `[value: boolean]` | Emitted when the state changes.  |
+| `change`            | `[value: boolean]` | State after the user toggles it. |

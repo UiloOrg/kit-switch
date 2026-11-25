@@ -1,6 +1,6 @@
 {
   "name": "@uilo/kit-switch",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Uilo base-vue USwitch 组件",
   "type": "module",
   "main": "./dist/index.js",
@@ -81,5 +81,9 @@
   "publishConfig": {
     "registry": "http://localhost:4873",
     "access": "restricted"
+  },
+  "uilo": {
+    "name": "USwitch",
+    "since": "0.1.0"
   }
 }

@@ -1,3 +1,5 @@
 {
+  "meta.title": "开关",
+  "meta.description": "即时生效的布尔开关，具备 switch 无障碍语义。",
   "examples.FeaturesDemo": "自定义颜色"
 }

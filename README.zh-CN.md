@@ -9,6 +9,7 @@
 - 分类：表单
 - 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-switch](https://github.com/UiloOrg/kit-switch)
+- 文档：[uilo.dev/zh-CN/components/switch](https://uilo.dev/zh-CN/components/switch)
 
 ## 安装
 
@@ -17,6 +18,14 @@ pnpm add @uilo/kit-switch
 ```
 
 ## 使用
+
+```ts
+import { USwitch } from '@uilo/kit-switch';
+```
+
+## 示例
+
+### 基础用法
 
 ```vue
 <script setup lang="ts">
@@ -84,10 +93,27 @@ const telemetry = ref(false);
 </style>
 ```
 
-## 示例
+### 自定义颜色
 
-- `BasicDemo.vue`：基础用法
-- `FeaturesDemo.vue`：自定义颜色
+```vue
+<script setup lang="ts">
+import { ref } from 'vue';
+
+import { USwitch } from '@uilo/kit-switch';
+
+const enabled = ref(true);
+</script>
+
+<template>
+  <USwitch
+    id="notify"
+    v-model="enabled"
+    label="通知"
+    on-color="var(--uilo-color-state-success)"
+    off-color="var(--uilo-color-border-strong)"
+  />
+</template>
+```
 
 ## API
 

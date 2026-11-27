@@ -9,6 +9,7 @@ Immediate boolean switch with switch semantics.
 - Category：Form
 - Since：0.1.0
 - Repository：[UiloOrg/kit-switch](https://github.com/UiloOrg/kit-switch)
+- Documentation：[uilo.dev/components/switch](https://uilo.dev/components/switch)
 
 ## Install
 
@@ -17,6 +18,14 @@ pnpm add @uilo/kit-switch
 ```
 
 ## Usage
+
+```ts
+import { USwitch } from '@uilo/kit-switch';
+```
+
+## Examples
+
+### Basic usage
 
 ```vue
 <script setup lang="ts">
@@ -84,10 +93,27 @@ const telemetry = ref(false);
 </style>
 ```
 
-## Examples
+### Custom colors
 
-- `BasicDemo.en-US.vue`: Basic usage
-- `FeaturesDemo.en-US.vue`: Custom colors
+```vue
+<script setup lang="ts">
+import { ref } from 'vue';
+
+import { USwitch } from '@uilo/kit-switch';
+
+const enabled = ref(true);
+</script>
+
+<template>
+  <USwitch
+    id="notify"
+    v-model="enabled"
+    label="Notifications"
+    on-color="var(--uilo-color-state-success)"
+    off-color="var(--uilo-color-border-strong)"
+  />
+</template>
+```
 
 ## API
 

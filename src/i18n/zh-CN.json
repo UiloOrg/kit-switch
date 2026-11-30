@@ -1,5 +1,9 @@
 {
   "meta.title": "开关",
-  "meta.description": "即时生效的布尔开关，具备 switch 无障碍语义。",
-  "examples.FeaturesDemo": "自定义颜色"
+  "meta.description": "即时生效的布尔开关，支持受控与非受控、加载、异步确认、尺寸与表单属性。",
+  "examples.BasicDemo": "基础用法",
+  "examples.StatesDemo": "状态",
+  "examples.SizesDemo": "尺寸",
+  "examples.FeaturesDemo": "自定义颜色与外部标签",
+  "examples.AsyncDemo": "异步确认"
 }

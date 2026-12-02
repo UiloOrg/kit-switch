@@ -105,10 +105,10 @@ export interface Expose {
 </script>
 
 <script setup lang="ts">
-import { useComponentSize } from '@uilo/kit-config';
+import { useComponentSize, useComponentProps } from '@uilo/kit-config';
 import { computed, ref } from 'vue';
 
-const props = withDefaults(defineProps<Props>(), {
+const rawProps = withDefaults(defineProps<Props>(), {
   modelValue: undefined,
   defaultChecked: false,
   label: '',
@@ -125,9 +125,10 @@ const props = withDefaults(defineProps<Props>(), {
   id: undefined,
 });
 const emit = defineEmits<Emits>();
+const props = useComponentProps('USwitch', rawProps);
 defineOptions({ inheritAttrs: false });
 
-const size = useComponentSize(props, ['sm', 'md', 'lg']);
+const resolvedSize = useComponentSize(props, ['sm', 'md', 'lg'], 'USwitch');
 const root = ref<HTMLButtonElement>();
 const input = ref<HTMLInputElement>();
 const innerChecked = ref(props.defaultChecked);
@@ -174,7 +175,7 @@ defineExpose({ root, input, focus, blur });
     role="switch"
     class="u-switch"
     :class="[
-      `u-switch--${size}`,
+      `u-switch--${resolvedSize}`,
       {
         'is-checked': checked,
         'is-disabled': disabled,

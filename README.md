@@ -365,16 +365,16 @@ const cancel = (): boolean => false;
 | ----------------- | ----------------------------------- | ------- | ---------------------------------------------------------------------- |
 | `modelValue?`     | `boolean`                           | `—`     | Switch state; controlled when provided.                                |
 | `defaultChecked?` | `boolean`                           | `false` | Initial state when uncontrolled.                                       |
-| `label?`          | `string`                            | `—`     | Accessible name used when there is no visible label.                   |
-| `ariaLabelledby?` | `string`                            | `—`     | Id of the visible label.                                               |
+| `label?`          | `string`                            | `''`    | Accessible name used when there is no visible label.                   |
+| `ariaLabelledby?` | `string`                            | `''`    | Id of the visible label.                                               |
 | `size?`           | `'sm' \| 'md' \| 'lg'`              | `'md'`  | Switch size.                                                           |
-| `onColor?`        | `string`                            | `—`     | On-state background token.                                             |
-| `offColor?`       | `string`                            | `—`     | Off-state background token.                                            |
+| `onColor?`        | `string`                            | `''`    | On-state background token.                                             |
+| `offColor?`       | `string`                            | `''`    | Off-state background token.                                            |
 | `disabled?`       | `boolean`                           | `false` | Whether interaction is disabled.                                       |
 | `readonly?`       | `boolean`                           | `false` | Whether readonly; focusable but not toggleable.                        |
 | `loading?`        | `boolean`                           | `false` | Whether loading; blocks toggling and marks aria-busy.                  |
 | `beforeChange?`   | `() => boolean \| Promise<boolean>` | `—`     | Hook before toggling; returning false or rejecting cancels the change. |
-| `name?`           | `string`                            | `—`     | Form field name.                                                       |
+| `name?`           | `string`                            | `''`    | Form field name.                                                       |
 | `value?`          | `string`                            | `'on'`  | Form value submitted when on.                                          |
 | `required?`       | `boolean`                           | `false` | Whether required.                                                      |
 | `id?`             | `string`                            | `—`     | Native id.                                                             |

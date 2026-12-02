@@ -365,16 +365,16 @@ const cancel = (): boolean => false;
 | ----------------- | ----------------------------------- | ------- | --------------------------------------------- |
 | `modelValue?`     | `boolean`                           | `—`     | 开关状态；传入时受控。                        |
 | `defaultChecked?` | `boolean`                           | `false` | 非受控时的初始状态。                          |
-| `label?`          | `string`                            | `—`     | 可访问名称；无可见标签时使用。                |
-| `ariaLabelledby?` | `string`                            | `—`     | 关联可见标签的 id。                           |
+| `label?`          | `string`                            | `''`    | 可访问名称；无可见标签时使用。                |
+| `ariaLabelledby?` | `string`                            | `''`    | 关联可见标签的 id。                           |
 | `size?`           | `'sm' \| 'md' \| 'lg'`              | `'md'`  | 开关尺寸。                                    |
-| `onColor?`        | `string`                            | `—`     | 开启态背景；仅接受 `--uilo-*` token 变量。    |
-| `offColor?`       | `string`                            | `—`     | 关闭态背景；仅接受 `--uilo-*` token 变量。    |
+| `onColor?`        | `string`                            | `''`    | 开启态背景；仅接受 `--uilo-*` token 变量。    |
+| `offColor?`       | `string`                            | `''`    | 关闭态背景；仅接受 `--uilo-*` token 变量。    |
 | `disabled?`       | `boolean`                           | `false` | 是否禁用。                                    |
 | `readonly?`       | `boolean`                           | `false` | 是否只读；可聚焦但不可切换。                  |
 | `loading?`        | `boolean`                           | `false` | 是否处于加载中；阻止切换并标记 aria-busy。    |
 | `beforeChange?`   | `() => boolean \| Promise<boolean>` | `—`     | 切换前钩子；返回 false 或 reject 时取消切换。 |
-| `name?`           | `string`                            | `—`     | 表单字段名。                                  |
+| `name?`           | `string`                            | `''`    | 表单字段名。                                  |
 | `value?`          | `string`                            | `'on'`  | 开启时提交的表单值。                          |
 | `required?`       | `boolean`                           | `false` | 是否必填。                                    |
 | `id?`             | `string`                            | `—`     | 原生 id。                                     |

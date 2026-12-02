@@ -214,7 +214,7 @@ defineExpose({ root, input, focus, blur });
 <style scoped>
 .u-switch {
   --u-switch-on: var(--u-switch-on-color, var(--uilo-color-action-primary));
-  --u-switch-off: var(--u-switch-off-color, var(--uilo-color-neutral-300));
+  --u-switch-off: var(--u-switch-off-color, var(--uilo-color-border-input));
 
   position: relative;
   display: inline-flex;
@@ -281,6 +281,8 @@ defineExpose({ root, input, focus, blur });
   justify-content: center;
   flex-shrink: 0;
   border-radius: var(--uilo-radius-full);
+
+  /* 滑块固定白色，保证在开关轨道与深色主题上都清晰 */
   background: var(--uilo-color-white);
   box-shadow: var(--uilo-shadow-sm);
   transition: transform var(--uilo-duration-fast) var(--uilo-ease-out);

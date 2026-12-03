@@ -231,6 +231,17 @@ defineExpose({ root, input, focus, blur });
     filter var(--uilo-duration-fast) var(--uilo-ease-out);
 }
 
+/* 触屏扩展点击热区，视觉尺寸保持不变 */
+.u-switch::after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: max(100%, var(--uilo-control-height-touch-min));
+  height: max(100%, var(--uilo-control-height-touch-min));
+  transform: translate(-50%, -50%);
+  content: '';
+}
+
 .u-switch:focus-visible {
   outline: var(--uilo-focus-ring-width) solid var(--uilo-color-focus-ring);
   outline-offset: var(--uilo-focus-ring-offset);

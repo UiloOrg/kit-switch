@@ -273,18 +273,18 @@ defineExpose({ root, input, focus, blur });
 }
 
 .u-switch--sm {
-  width: 32px;
-  height: 18px;
+  width: var(--uilo-size-32);
+  height: var(--uilo-size-18);
 }
 
 .u-switch--md {
-  width: 40px;
-  height: 22px;
+  width: var(--uilo-size-40);
+  height: var(--uilo-size-22);
 }
 
 .u-switch--lg {
-  width: 48px;
-  height: 26px;
+  width: var(--uilo-size-48);
+  height: var(--uilo-size-26);
 }
 
 .u-switch__thumb {
@@ -301,37 +301,37 @@ defineExpose({ root, input, focus, blur });
 }
 
 .u-switch--sm .u-switch__thumb {
-  width: 14px;
-  height: 14px;
+  width: var(--uilo-size-14);
+  height: var(--uilo-size-14);
 }
 
 .u-switch--md .u-switch__thumb {
-  width: 18px;
-  height: 18px;
+  width: var(--uilo-size-18);
+  height: var(--uilo-size-18);
 }
 
 .u-switch--lg .u-switch__thumb {
-  width: 22px;
-  height: 22px;
+  width: var(--uilo-size-22);
+  height: var(--uilo-size-22);
 }
 
 .u-switch--sm.is-checked .u-switch__thumb {
-  transform: translateX(14px);
+  transform: translateX(var(--uilo-size-14));
 }
 
 .u-switch--md.is-checked .u-switch__thumb {
-  transform: translateX(18px);
+  transform: translateX(var(--uilo-size-18));
 }
 
 .u-switch--lg.is-checked .u-switch__thumb {
-  transform: translateX(22px);
+  transform: translateX(var(--uilo-size-22));
 }
 
 .u-switch__spinner {
   box-sizing: border-box;
   width: var(--uilo-space-2);
   height: var(--uilo-space-2);
-  border: 1px solid var(--uilo-color-action-primary);
+  border: var(--uilo-border-width-hairline) solid var(--uilo-color-action-primary);
   border-right-color: transparent;
   border-bottom-color: transparent;
   border-radius: var(--uilo-radius-full);
@@ -340,8 +340,8 @@ defineExpose({ root, input, focus, blur });
 
 .u-switch__input {
   position: absolute;
-  width: 1px;
-  height: 1px;
+  width: var(--uilo-size-1);
+  height: var(--uilo-size-1);
   overflow: hidden;
   pointer-events: none;
   clip-path: inset(50%);

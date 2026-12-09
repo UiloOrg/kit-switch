@@ -242,11 +242,6 @@ defineExpose({ root, input, focus, blur });
   content: '';
 }
 
-.u-switch:focus-visible {
-  outline: var(--uilo-focus-ring-width) solid var(--uilo-color-focus-ring);
-  outline-offset: var(--uilo-focus-ring-offset);
-}
-
 .u-switch:not(.is-disabled, .is-readonly, .is-loading):hover {
   filter: brightness(0.96);
 }

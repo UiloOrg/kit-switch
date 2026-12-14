@@ -13,10 +13,10 @@ English | [简体中文](https://github.com/UiloOrg/kit-switch/blob/main/README.
 
 Immediate boolean switch with controlled and uncontrolled state, loading, async confirmation, sizes and native form attributes.
 
-- Category：Form
-- Since：0.1.0
-- Repository：[UiloOrg/kit-switch](https://github.com/UiloOrg/kit-switch)
-- Documentation：[uilo.dev/components/switch](https://uilo.dev/components/switch)
+- Category: Form
+- Since: 0.1.0
+- Repository: [UiloOrg/kit-switch](https://github.com/UiloOrg/kit-switch)
+- Documentation: [uiloorg.github.io/kit/components/switch](https://uiloorg.github.io/kit/components/switch)
 
 ## Install
 

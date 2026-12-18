@@ -85,22 +85,5 @@
   },
   "publishConfig": {
     "access": "restricted"
-  },
-  "uilo": {
-    "name": "USwitch",
-    "since": "0.1.0",
-    "examplesOrder": [
-      "BasicDemo",
-      "StatesDemo",
-      "SizesDemo",
-      "FeaturesDemo",
-      "AsyncDemo"
-    ],
-    "readmeBanner": {
-      "light": "./assets/uilo-kit-lockup.svg",
-      "dark": "./assets/uilo-kit-lockup-dark.svg",
-      "alt": "Uilo Kit",
-      "width": 168
-    }
   }
 }

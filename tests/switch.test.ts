@@ -1,7 +1,7 @@
 import { flushPromises, mount } from '@vue/test-utils';
 import { describe, expect, it } from 'vitest';
 
-import USwitch from '../src/USwitch.vue';
+import { USwitch } from '../src';
 
 describe('USwitch', () => {
   it('点击切换并暴露 switch 语义', async () => {

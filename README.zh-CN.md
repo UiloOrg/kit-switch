@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-switch/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改组件 `<script>` 块的 TSDoc、`src/i18n/*.json` 文案或 `package.json` 的 `uilo` 后运行 `pnpm docs:gen`。
-
 即时生效的布尔开关，支持受控与非受控、加载、异步确认、尺寸与表单属性。
 
 - 分类：表单

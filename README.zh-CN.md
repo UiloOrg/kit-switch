@@ -12,7 +12,6 @@
 即时生效的布尔开关，支持受控与非受控、加载、异步确认、尺寸与表单属性。
 
 - 分类：表单
-- 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-switch](https://github.com/UiloOrg/kit-switch)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/switch](https://uiloorg.github.io/kit/zh-CN/components/switch)
 

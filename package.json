@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-switch",
   "version": "1.0.0",
-  "description": "Uilo base-vue USwitch 组件",
+  "description": "USwitch component for Uilo base-vue",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
